@@ -22,6 +22,18 @@ Working today on Linux desktop:
 - stream MJPEG to `v4l2loopback`
 - install as a local Arch package with udev and systemd integration
 
+Working today on Android:
+
+- standalone USB Host viewer app
+- auto-launch and permission flow for the known USB IDs
+- live JPEG preview
+- capture to gallery
+- full-screen preview with pinch zoom and pan
+
+Not supported on stock Android:
+
+- appearing as a system camera in other apps
+
 ## Workspace
 
 The Rust code lives in `crates/`:
@@ -97,6 +109,25 @@ sudo pacman -Rns anyscope
 ```
 
 Operational details live in [`linux/README.md`](linux/README.md).
+
+## Android App
+
+The Android viewer lives in [`android/`](android/).
+
+Build and install:
+
+```bash
+cd android
+./gradlew assembleDebug
+./gradlew installDebug
+adb shell am start -n org.anyscope.viewer/.MainActivity
+```
+
+The app is a standalone viewer built on the Android USB Host API. On a normal,
+non-root phone it cannot register this otoscope as a system Camera2 device for
+other apps, because this hardware is vendor-protocol USB rather than UVC and
+Android only exposes external cameras to other apps through system-level camera
+HAL integration.
 
 ## Service Verification
 

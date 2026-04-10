@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnyScope Viewer</string>
+    <string name="status_waiting">Connect the scope</string>
+    <string name="detail_waiting">USB preview starts here as soon as Android grants access. Pinch to zoom once frames appear.</string>
+    <string name="reconnect">Reconnect</string>
+    <string name="capture">Capture</string>
+    <string name="preview_content_description">AnyScope preview</string>
+</resources>

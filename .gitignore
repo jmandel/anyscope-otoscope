@@ -2,5 +2,10 @@
 /captures
 /pkg
 /src
+/android/.gradle
+/android/.kotlin
+/android/build
+/android/app/build
+/android/local.properties
 /*.pkg.tar.zst
 /*.pkg.tar.zst.sig
