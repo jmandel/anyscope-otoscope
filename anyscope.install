@@ -1,0 +1,35 @@
+post_install() {
+    systemctl daemon-reload >/dev/null 2>&1 || true
+    udevadm control --reload-rules >/dev/null 2>&1 || true
+
+    cat <<'EOF'
+==> anyscope installed
+
+The package now owns:
+  - /usr/bin/anyscoped
+  - /usr/lib/systemd/system/anyscoped.service
+  - /usr/lib/udev/rules.d/99-anyscope.rules
+  - /usr/lib/modprobe.d/anyscope-v4l2loopback.conf
+
+If you have older manual installs, remove or rename these so they do not shadow
+the packaged copies:
+  - /usr/local/bin/anyscoped
+  - /etc/systemd/system/anyscoped.service
+  - /etc/udev/rules.d/99-anyscope.rules
+  - /etc/modprobe.d/anyscope-v4l2loopback.conf
+
+Replug the scope after install so the packaged udev rule can fire.
+Uninstall later with:
+  sudo pacman -Rns anyscope
+EOF
+}
+
+post_upgrade() {
+    systemctl daemon-reload >/dev/null 2>&1 || true
+    udevadm control --reload-rules >/dev/null 2>&1 || true
+}
+
+post_remove() {
+    systemctl daemon-reload >/dev/null 2>&1 || true
+    udevadm control --reload-rules >/dev/null 2>&1 || true
+}

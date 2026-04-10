@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "crates/anyscope-protocol",
+    "crates/anyscope-usb",
+    "crates/anyscope-v4l2",
+    "crates/anyscoped",
+]
+resolver = "3"

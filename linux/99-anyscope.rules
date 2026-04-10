@@ -1,0 +1,3 @@
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="2ce3", ATTR{idProduct}=="3828", MODE:="0666", TAG+="uaccess", TAG+="systemd", ENV{SYSTEMD_WANTS}+="anyscoped.service"
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0329", ATTR{idProduct}=="2022", MODE:="0666", TAG+="uaccess", TAG+="systemd", ENV{SYSTEMD_WANTS}+="anyscoped.service"
+

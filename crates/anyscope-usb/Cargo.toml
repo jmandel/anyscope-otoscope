@@ -1,0 +1,8 @@
+[package]
+name = "anyscope-usb"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyscope-protocol = { path = "../anyscope-protocol" }
+rusb = "0.9"

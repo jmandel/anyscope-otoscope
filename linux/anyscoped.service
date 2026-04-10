@@ -1,0 +1,16 @@
+[Unit]
+Description=AnyScope USB otoscope bridge
+After=systemd-udevd.service
+Requires=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStartPre=-/usr/bin/modprobe v4l2loopback video_nr=10 card_label=AnyScope exclusive_caps=1
+ExecStart=/usr/bin/anyscoped --video-device /dev/video10 --forever --frame-timeout-ms 1000
+Restart=on-failure
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+supercamera/__init__.py,sha256=L6mHirGmONzMDZ2tQriqmYCCcteuBIeqY61ckwxbnu4,261
+supercamera/camera.py,sha256=M2KEv5mIBAZEtA4rDOXfO9S8EqSFF45sNt6JHoABSvE,9389
+supercamera/cli.py,sha256=JAAEsjFCYofhgVu2lYLTHXEd0rwv9HPvDjGJO7khE1M,3395
+supercamera/validate.py,sha256=aGKlnKKUP7_GOjYufLs54c6kXcakv2ZL1xvn_oKfgqs,823
+supercamera-0.1.0.dist-info/METADATA,sha256=KDbZlnTWbPdlGzphN_9Jbp8a2JZw1926i3WetVx80Ko,4810
+supercamera-0.1.0.dist-info/WHEEL,sha256=QccIxa26bgl1E6uMy58deGWi-0aeIkkangHcxk2kWfw,87
+supercamera-0.1.0.dist-info/entry_points.txt,sha256=sQR_ix78oyldDgDVR1rXfcrAotyvAkZNja7j9mhd8Mk,53
+supercamera-0.1.0.dist-info/RECORD,,

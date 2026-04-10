@@ -1,0 +1,8 @@
+[package]
+name = "anyscoped"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyscope-usb = { path = "../anyscope-usb" }
+anyscope-v4l2 = { path = "../anyscope-v4l2" }
